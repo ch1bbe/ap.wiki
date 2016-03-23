@@ -1,4 +1,5 @@
-From vagrant tutorial https://www.vagrantup.com/docs/getting-started/
+## From vagrant tutorial
+https://www.vagrantup.com/docs/getting-started/
 
-.vagrant contains the image to be used etc.
+* .vagrant folder contains the image to be used etc.
 
